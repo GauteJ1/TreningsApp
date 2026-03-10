@@ -1,0 +1,321 @@
+{
+  "workouts": [
+    {
+      "id": "a1b2603d-449d-435c-a5d2-76fb497fbf14",
+      "date": "2026-02-28",
+      "type": "running",
+      "duration_minutes": 40,
+      "distance_km": 4.5,
+      "volume_kg": null,
+      "subtype": "treadmill",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "c6fd21e4-e515-4c5e-b55f-1ec987e194dd",
+      "date": "2026-02-28",
+      "type": "stretching",
+      "duration_minutes": 10,
+      "distance_km": null,
+      "volume_kg": null,
+      "subtype": null,
+      "new_session": false,
+      "notes": ""
+    },
+    {
+      "id": "fb069902-48ee-4f67-b553-bf1eb782925a",
+      "date": "2026-02-27",
+      "type": "strength",
+      "duration_minutes": 89,
+      "distance_km": null,
+      "volume_kg": 5964.0,
+      "subtype": "upper_body",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "b58d61d7-7afd-4f86-98e5-3cf28da49341",
+      "date": "2026-02-24",
+      "type": "running",
+      "duration_minutes": 55,
+      "distance_km": 6.0,
+      "volume_kg": null,
+      "subtype": "treadmill",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "7cc1ff28-d7ce-4d68-8c0f-5208a2621bcc",
+      "date": "2026-02-24",
+      "type": "stretching",
+      "duration_minutes": 10,
+      "distance_km": null,
+      "volume_kg": null,
+      "subtype": null,
+      "new_session": false,
+      "notes": ""
+    },
+    {
+      "id": "e3450e69-e8ed-490e-9acf-52b6f568785d",
+      "date": "2026-02-23",
+      "type": "strength",
+      "duration_minutes": 60,
+      "distance_km": null,
+      "volume_kg": 8510.0,
+      "subtype": "upper_body",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "a7b5c762-b88b-4462-97d2-27d0ba6081dc",
+      "date": "2026-02-22",
+      "type": "skiing",
+      "duration_minutes": 79,
+      "distance_km": 11.18,
+      "volume_kg": null,
+      "subtype": null,
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "78101fe4-3d7d-40e3-bf6b-e6c742224580",
+      "date": "2026-02-21",
+      "type": "running",
+      "duration_minutes": 40,
+      "distance_km": 4.0,
+      "volume_kg": null,
+      "subtype": "treadmill",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "ae7661c2-ed0e-46c5-ac3d-7f54d950f464",
+      "date": "2026-02-18",
+      "type": "strength",
+      "duration_minutes": 120,
+      "distance_km": null,
+      "volume_kg": 11339.0,
+      "subtype": "upper_body",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "cb481dc5-5b73-44b8-8b64-fa5a96587b89",
+      "date": "2026-02-15",
+      "type": "strength",
+      "duration_minutes": 50,
+      "distance_km": null,
+      "volume_kg": 4834.0,
+      "subtype": "legs",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "4cb6db35-cfda-49ff-8f49-31261cd29980",
+      "date": "2026-02-09",
+      "type": "strength",
+      "duration_minutes": 69,
+      "distance_km": null,
+      "volume_kg": 9662.0,
+      "subtype": "full_body",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "b9dad65a-9965-4949-b5a3-eba05413421d",
+      "date": "2026-02-05",
+      "type": "strength",
+      "duration_minutes": 113,
+      "distance_km": null,
+      "volume_kg": 10402.0,
+      "subtype": "upper_body",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "3c756200-6f77-4243-a7be-40ae879cc644",
+      "date": "2026-02-03",
+      "type": "skiing",
+      "duration_minutes": 74,
+      "distance_km": 10.66,
+      "volume_kg": null,
+      "subtype": null,
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "1c3bf589-19dc-4b8b-a80a-31a70ba1672e",
+      "date": "2026-01-21",
+      "type": "strength",
+      "duration_minutes": 76,
+      "distance_km": null,
+      "volume_kg": 8685.0,
+      "subtype": "full_body",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "3b01ebd7-fe59-43e8-a7c1-32ab806a61c9",
+      "date": "2026-01-18",
+      "type": "running",
+      "duration_minutes": 40,
+      "distance_km": 4.0,
+      "volume_kg": null,
+      "subtype": "treadmill",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "e2ec78a4-8ea0-4964-9cb6-bdfd579d297f",
+      "date": "2026-01-18",
+      "type": "stretching",
+      "duration_minutes": 10,
+      "distance_km": null,
+      "volume_kg": null,
+      "subtype": null,
+      "new_session": false,
+      "notes": ""
+    },
+    {
+      "id": "4d5bbe3a-01d8-4c9d-a413-0040e77c1f98",
+      "date": "2026-01-14",
+      "type": "skiing",
+      "duration_minutes": 161,
+      "distance_km": 19.96,
+      "volume_kg": null,
+      "subtype": null,
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "19a32d43-146a-45c2-8050-e70fad4a4e59",
+      "date": "2026-01-09",
+      "type": "skiing",
+      "duration_minutes": 90,
+      "distance_km": 10.13,
+      "volume_kg": null,
+      "subtype": null,
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "d10afff6-a28c-40a9-8092-6b4178507f2c",
+      "date": "2026-01-11",
+      "type": "strength",
+      "duration_minutes": 75,
+      "distance_km": null,
+      "volume_kg": 11474.0,
+      "subtype": "full_body",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "79b2e9b4-e5dc-40a1-a99c-9419725938c5",
+      "date": "2026-01-08",
+      "type": "strength",
+      "duration_minutes": 55,
+      "distance_km": null,
+      "volume_kg": 6886.0,
+      "subtype": "full_body",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "6e0c7362-d69c-4b46-8f21-7abe214c8985",
+      "date": "2026-03-01",
+      "type": "strength",
+      "duration_minutes": 120,
+      "distance_km": null,
+      "volume_kg": 10260.0,
+      "subtype": "legs",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "d2cea0fb-1af6-48f0-bcea-f6f8abad07d9",
+      "date": "2026-03-02",
+      "type": "skiing",
+      "duration_minutes": 250,
+      "distance_km": 31.53,
+      "volume_kg": null,
+      "subtype": null,
+      "new_session": true,
+      "notes": "Langt broder"
+    },
+    {
+      "id": "fc8d3e09-dcc8-4366-8448-4d9d65f17609",
+      "date": "2026-03-06",
+      "type": "strength",
+      "duration_minutes": 93,
+      "distance_km": null,
+      "volume_kg": 9562.0,
+      "subtype": "upper_body",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "295193c9-4659-44b7-9ed0-009174b0ca2c",
+      "date": "2026-03-05",
+      "type": "running",
+      "duration_minutes": 55,
+      "distance_km": 7.0,
+      "volume_kg": null,
+      "subtype": "treadmill",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "9c782fa7-8ee6-4c95-9a2d-1d0ef806de47",
+      "date": "2026-03-07",
+      "type": "strength",
+      "duration_minutes": 65,
+      "distance_km": null,
+      "volume_kg": 7695.0,
+      "subtype": "legs",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "b035af1d-8a16-4b34-a19e-2cc57221f92a",
+      "date": "2026-03-08",
+      "type": "running",
+      "duration_minutes": 58,
+      "distance_km": 6.9,
+      "volume_kg": null,
+      "subtype": "treadmill",
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "9cfdc017-dc5c-4882-857e-1b68d8e9fdc7",
+      "date": "2026-03-09",
+      "type": "yoga",
+      "duration_minutes": 28,
+      "distance_km": null,
+      "volume_kg": null,
+      "subtype": null,
+      "new_session": true,
+      "notes": ""
+    },
+    {
+      "id": "d5868f35-7ba1-47ea-bb96-77083d761d94",
+      "date": "2026-03-10",
+      "type": "strength",
+      "duration_minutes": 111,
+      "distance_km": null,
+      "volume_kg": 12643.0,
+      "subtype": "upper_body",
+      "new_session": true,
+      "notes": ""
+    }
+  ],
+  "goals": {
+    "year": 2026,
+    "total_km": 500.0,
+    "running_km": 400.0,
+    "skiing_km": 100.0,
+    "total_hours": 200.0,
+    "total_volume_kg": 1000000.0,
+    "total_sessions": 150
+  }
+}
